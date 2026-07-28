@@ -1,0 +1,2 @@
+# mycollage
+not speicified
